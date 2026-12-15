@@ -43,7 +43,7 @@ Aynı veri kümesinde hedef değiştikçe problemin de değiştiğini göstermek
 1. Yukarıdaki **Open in Colab** rozetine tıklayın.
 2. Colab, GitHub'dan açılan defter için uyarı gösterirse **Yine de çalıştır** deyin.
 3. **Çalışma zamanı → Tümünü çalıştır**. Ek kurulum gerekmez; veri otomatik indirilir.
-4. Bütün tablolar ve grafikler yeniden hesaplanır. Çok çekirdekli bir dizüstünde tam çalıştırma yaklaşık 4 dakika sürdü; Colab'ın 2 çekirdekli CPU çalışma zamanında daha uzun sürer.
+4. Bütün tablolar ve grafikler yeniden hesaplanır. Colab'ın CPU çalışma zamanında tam çalıştırma yaklaşık 15 dakika sürer.
 
 ## Yerelde çalıştırma
 

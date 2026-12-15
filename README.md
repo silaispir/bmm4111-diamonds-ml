@@ -17,7 +17,7 @@ Aynı veri kümesinde hedef değiştikçe problemin de değiştiğini göstermek
 | 3.3 Kümeleme | yok | KMeans; dirsek, silhouette ve kararlılık (ARI) ile k seçimi; küme profilleri |
 | 3.4 Sızıntı denetimi | hepsi | Gruplu ve tabakalı bölme, `Pipeline`, dört ölçülen sızıntı deneyi |
 
-Üç görevde de aynı 15 özellik kullanılır. Bir görevin hedefi diğer görevlerde özellik değildir.
+Sınıflandırma ve regresyon aynı 15 özelliği, kümeleme bunlardan 7 sayısal özelliği kullanır. Bir görevin hedefi diğer görevlerde özellik değildir.
 
 ## Veri kaynağı
 

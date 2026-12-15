@@ -60,4 +60,4 @@ jupyter notebook Melbourne_Housing_ML.ipynb
 - **Yalnız eğitimden öğrenme:** doldurma, ölçekleme, kodlama ve hedef dönüşümü `Pipeline` içindedir; çapraz doğrulamada her katın kendi eğitim kısmından öğrenilir.
 - **Model seçimi** yalnız eğitim kümesindeki 5 katlı çapraz doğrulama ile yapılır; test kümesi en sonda bir kez kullanılır.
 - **Tek tohum:** `SEED = 42`.
-- Tablolardaki ve grafiklerdeki sayılar koda elle yazılmamıştır; defter her çalıştırıldığında yeniden hesaplanır. Yorum hücreleri `SEED = 42` ile alınan sonuçlara göre yazılmıştır; kütüphane sürümleri arasında küçük sayısal farklar olabilir.
+- Tablolardaki ve grafiklerdeki sayılar koda elle yazılmamıştır; defter her çalıştırıldığında yeniden hesaplanır. Yorum hücreleri ve depodaki çıktılar `SEED = 42` ve Colab'daki kütüphane sürümleriyle (scikit-learn 1.6) alınmıştır; farklı sürümlerde bölme ve sayılar küçük ölçüde değişebilir.

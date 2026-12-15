@@ -1,6 +1,6 @@
 # BMM4111 Makine Öğrenmesi Dönem Ödevi: Melbourne Konut Satışları
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/silaispir/bmm4111-diamonds-ml/blob/main/Melbourne_Housing_ML.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/silaispir/bmm4111-melbourne-ml/blob/main/Melbourne_Housing_ML.ipynb)
 
 **Bir veri kümesi, üç problem: sınıflandırma, regresyon ve kümeleme.**
 Balıkesir Üniversitesi, Bilgisayar Mühendisliği Bölümü, BMM4111 Makine Öğrenmesi dönem ödevi.

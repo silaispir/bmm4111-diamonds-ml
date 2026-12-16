@@ -13,7 +13,7 @@ Aynı veri kümesinde hedef değiştikçe problemin de değiştiğini göstermek
 |---|---|---|
 | 2 Veri tanıma | — | Eksik değer örüntüsü, tutarsız/imkânsız değerler, tekrar satışlar, aykırı değerler |
 | 3.1 Sınıflandırma | `Type` (müstakil ev / daire / şehir evi) | Baseline, Lojistik Regresyon, Rastgele Orman, YSA (`MLPClassifier`); macro F1 |
-| 3.2 Regresyon | `Price` (AUD) | Baseline, Ridge, Rastgele Orman, YSA (`MLPRegressor`); log-hedef; MAE, MSE, RMSE, R², MAPE |
+| 3.2 Regresyon | `Price` (AUD) | Baseline, Ridge, Rastgele Orman, Gradient Boosting, YSA (`MLPRegressor`); log-hedef; MAE, MSE, RMSE, R², MAPE |
 | 3.3 Kümeleme | yok | KMeans; dirsek, silhouette ve kararlılık (ARI) ile k seçimi; küme profilleri |
 | 3.4 Sızıntı denetimi | hepsi | Gruplu ve tabakalı bölme, `Pipeline`, dört ölçülen sızıntı deneyi |
 
